@@ -1,0 +1,556 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2008/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <Body>
+    <ReportItems>
+      <Tablix Name="Tablix3">
+        <TablixBody>
+          <TablixColumns>
+            <TablixColumn>
+              <Width>3.5795cm</Width>
+            </TablixColumn>
+            <TablixColumn>
+              <Width>2.20367cm</Width>
+            </TablixColumn>
+            <TablixColumn>
+              <Width>3.09267cm</Width>
+            </TablixColumn>
+            <TablixColumn>
+              <Width>4.29917cm</Width>
+            </TablixColumn>
+          </TablixColumns>
+          <TablixRows>
+            <TablixRow>
+              <Height>0.6cm</Height>
+              <TablixCells>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox13">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>Teacher name</Value>
+                              <Style />
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox13</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Color>LightGrey</Color>
+                          <Style>Solid</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox15">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>Gender</Value>
+                              <Style />
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox15</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Color>LightGrey</Color>
+                          <Style>Solid</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox17">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>Dname</Value>
+                              <Style />
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox17</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Color>LightGrey</Color>
+                          <Style>Solid</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Textbox19">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>head of departement</Value>
+                              <Style />
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Textbox19</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Color>LightGrey</Color>
+                          <Style>Solid</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+              </TablixCells>
+            </TablixRow>
+            <TablixRow>
+              <Height>0.6cm</Height>
+              <TablixCells>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Teacher_name">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>=Fields!Teacher_name.Value</Value>
+                              <Style />
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Teacher_name</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Color>LightGrey</Color>
+                          <Style>Solid</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Gender">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>=Fields!Gender.Value</Value>
+                              <Style />
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Gender</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Color>LightGrey</Color>
+                          <Style>Solid</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="Dname">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>=Fields!Dname.Value</Value>
+                              <Style />
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>Dname</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Color>LightGrey</Color>
+                          <Style>Solid</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+                <TablixCell>
+                  <CellContents>
+                    <Textbox Name="head_of_departement">
+                      <CanGrow>true</CanGrow>
+                      <KeepTogether>true</KeepTogether>
+                      <Paragraphs>
+                        <Paragraph>
+                          <TextRuns>
+                            <TextRun>
+                              <Value>=Fields!head_of_departement.Value</Value>
+                              <Style />
+                            </TextRun>
+                          </TextRuns>
+                          <Style />
+                        </Paragraph>
+                      </Paragraphs>
+                      <rd:DefaultName>head_of_departement</rd:DefaultName>
+                      <Style>
+                        <Border>
+                          <Color>LightGrey</Color>
+                          <Style>Solid</Style>
+                        </Border>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                        <PaddingTop>2pt</PaddingTop>
+                        <PaddingBottom>2pt</PaddingBottom>
+                      </Style>
+                    </Textbox>
+                  </CellContents>
+                </TablixCell>
+              </TablixCells>
+            </TablixRow>
+          </TablixRows>
+        </TablixBody>
+        <TablixColumnHierarchy>
+          <TablixMembers>
+            <TablixMember />
+            <TablixMember />
+            <TablixMember />
+            <TablixMember />
+          </TablixMembers>
+        </TablixColumnHierarchy>
+        <TablixRowHierarchy>
+          <TablixMembers>
+            <TablixMember>
+              <KeepWithGroup>After</KeepWithGroup>
+            </TablixMember>
+            <TablixMember>
+              <Group Name="Details" />
+            </TablixMember>
+          </TablixMembers>
+        </TablixRowHierarchy>
+        <DataSetName>DataSet1</DataSetName>
+        <Top>0.19587cm</Top>
+        <Left>0.54187cm</Left>
+        <Height>1.2cm</Height>
+        <Width>13.17501cm</Width>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+        </Style>
+      </Tablix>
+      <Image Name="Image1">
+        <Source>Embedded</Source>
+        <Value>mti</Value>
+        <Sizing>FitProportional</Sizing>
+        <Top>0.79587cm</Top>
+        <Left>15.10969cm</Left>
+        <Height>3.26813cm</Height>
+        <Width>5.6275cm</Width>
+        <ZIndex>1</ZIndex>
+        <Style>
+          <Border>
+            <Style>None</Style>
+          </Border>
+        </Style>
+      </Image>
+    </ReportItems>
+    <Height>1.91667in</Height>
+    <Style />
+  </Body>
+  <Width>9.33925in</Width>
+  <Page>
+    <PageHeader>
+      <Height>1.37583cm</Height>
+      <PrintOnFirstPage>true</PrintOnFirstPage>
+      <PrintOnLastPage>true</PrintOnLastPage>
+      <ReportItems>
+        <Textbox Name="ExecutionTime">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>22/10/2022</Value>
+                  <Style>
+                    <FontWeight>Bold</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Value>11:11 pm</Value>
+                  <Style>
+                    <FontWeight>Bold</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>ExecutionTime</rd:DefaultName>
+          <Top>0.09737cm</Top>
+          <Left>17.83503cm</Left>
+          <Height>0.87516cm</Height>
+          <Width>2.5cm</Width>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="ReportName">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Label>Report by Teacher name</Label>
+                  <Value>Report by Teacher name</Value>
+                  <Style>
+                    <FontSize>12pt</FontSize>
+                    <FontWeight>Bold</FontWeight>
+                    <Color>Blue</Color>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>ReportName</rd:DefaultName>
+          <Top>0.37253cm</Top>
+          <Left>9.12137cm</Left>
+          <Height>0.6cm</Height>
+          <Width>5.50566cm</Width>
+          <ZIndex>1</ZIndex>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+        <Textbox Name="Language">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Label>UK - English</Label>
+                  <Value>=User!Language</Value>
+                  <Style>
+                    <FontSize>12pt</FontSize>
+                    <FontWeight>Bold</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>Language</rd:DefaultName>
+          <Top>0.37253cm</Top>
+          <Left>0.54187cm</Left>
+          <Height>0.6cm</Height>
+          <Width>2.96567cm</Width>
+          <ZIndex>2</ZIndex>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+      </ReportItems>
+      <Style>
+        <Border>
+          <Style>None</Style>
+        </Border>
+      </Style>
+    </PageHeader>
+    <PageFooter>
+      <Height>1.05833cm</Height>
+      <PrintOnFirstPage>true</PrintOnFirstPage>
+      <PrintOnLastPage>true</PrintOnLastPage>
+      <ReportItems>
+        <Textbox Name="PageNumber">
+          <CanGrow>true</CanGrow>
+          <KeepTogether>true</KeepTogether>
+          <Paragraphs>
+            <Paragraph>
+              <TextRuns>
+                <TextRun>
+                  <Label>1</Label>
+                  <Value>=Globals!PageNumber</Value>
+                  <Style>
+                    <FontWeight>Bold</FontWeight>
+                  </Style>
+                </TextRun>
+              </TextRuns>
+              <Style />
+            </Paragraph>
+          </Paragraphs>
+          <rd:DefaultName>PageNumber</rd:DefaultName>
+          <Top>0.17639cm</Top>
+          <Left>13.05837cm</Left>
+          <Height>0.49417cm</Height>
+          <Width>0.6585cm</Width>
+          <Style>
+            <Border>
+              <Style>None</Style>
+            </Border>
+            <PaddingLeft>2pt</PaddingLeft>
+            <PaddingRight>2pt</PaddingRight>
+            <PaddingTop>2pt</PaddingTop>
+            <PaddingBottom>2pt</PaddingBottom>
+          </Style>
+        </Textbox>
+      </ReportItems>
+      <Style>
+        <Border>
+          <Style>None</Style>
+        </Border>
+      </Style>
+    </PageFooter>
+    <PageHeight>29.7cm</PageHeight>
+    <PageWidth>21cm</PageWidth>
+    <LeftMargin>2cm</LeftMargin>
+    <RightMargin>2cm</RightMargin>
+    <TopMargin>2cm</TopMargin>
+    <BottomMargin>2cm</BottomMargin>
+    <ColumnSpacing>0.13cm</ColumnSpacing>
+    <Style />
+  </Page>
+  <AutoRefresh>0</AutoRefresh>
+  <DataSources>
+    <DataSource Name="universityDataSet">
+      <ConnectionProperties>
+        <DataProvider>System.Data.DataSet</DataProvider>
+        <ConnectString>/* Local Connection */</ConnectString>
+      </ConnectionProperties>
+      <rd:DataSourceID>4d33325b-24f8-4c1a-8f8a-e3c875709652</rd:DataSourceID>
+    </DataSource>
+  </DataSources>
+  <DataSets>
+    <DataSet Name="DataSet1">
+      <Query>
+        <DataSourceName>universityDataSet</DataSourceName>
+        <CommandText>/* Local Query */</CommandText>
+      </Query>
+      <Fields>
+        <Field Name="Teacher_name">
+          <DataField>Teacher_name</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Gender">
+          <DataField>Gender</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Dname">
+          <DataField>Dname</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="head_of_departement">
+          <DataField>head_of_departement</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+      </Fields>
+      <rd:DataSetInfo>
+        <rd:DataSetName>universityDataSet</rd:DataSetName>
+        <rd:SchemaPath>C:\Users\karee\OneDrive\Desktop\windows c#\universityDB\universityDB\universityDataSet.xsd</rd:SchemaPath>
+        <rd:TableName>Rep Teachers</rd:TableName>
+        <rd:TableAdapterFillMethod>Fill</rd:TableAdapterFillMethod>
+        <rd:TableAdapterGetDataMethod>GetData</rd:TableAdapterGetDataMethod>
+        <rd:TableAdapterName>Rep_TeachersTableAdapter</rd:TableAdapterName>
+      </rd:DataSetInfo>
+    </DataSet>
+  </DataSets>
+  <EmbeddedImages>
+    <EmbeddedImage Name="mti">
+      <MIMEType>image/png</MIMEType>
+      <ImageData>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</ImageData>
+    </EmbeddedImage>
+  </EmbeddedImages>
+  <rd:ReportUnitType>Cm</rd:ReportUnitType>
+  <rd:ReportID>f593e3bf-f686-43c8-b4eb-7a7b87653fb2</rd:ReportID>
+</Report>
